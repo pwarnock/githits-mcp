@@ -1,0 +1,13 @@
+{
+  "name": "githits-mcp",
+  "version": "1.0.0",
+  "description": "GitHits MCP server - Search millions of code examples from open source repositories",
+  "author": {
+    "name": "Olli-Pekka Heinisuo",
+    "url": "https://githits.com"
+  },
+  "homepage": "https://github.com/pwarnock/githits-mcp",
+  "repository": "https://github.com/pwarnock/githits-mcp",
+  "license": "MIT",
+  "keywords": ["githits", "code-search", "mcp", "examples", "snippets"]
+}
